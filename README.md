@@ -1,0 +1,1 @@
+Healtaly.ai is a FastAPI, LangChain, and OpenAI nutrition coach localized for Milan with a Swiss black-and-white editorial UI. Tool-calling workflows log meals, track steps, compute adjusted energy budgets, and stream SSE updates with strict schemas, clear estimate labels, and GDPR-aware boundaries for maintainable, high-trust conversational health softwar
